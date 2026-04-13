@@ -1,0 +1,11 @@
+C:\Users\LCT\Desktop\8888\MovieTicketOrder\bin\Debug\MovieTicketOrder.exe.config
+C:\Users\LCT\Desktop\8888\MovieTicketOrder\bin\Debug\MovieTicketOrder.exe
+C:\Users\LCT\Desktop\8888\MovieTicketOrder\bin\Debug\MovieTicketOrder.pdb
+C:\Users\LCT\Desktop\8888\MovieTicketOrder\obj\Debug\MovieTicketOrder.csproj.AssemblyReference.cache
+C:\Users\LCT\Desktop\8888\MovieTicketOrder\obj\Debug\MovieTicketOrder.Form1.resources
+C:\Users\LCT\Desktop\8888\MovieTicketOrder\obj\Debug\MovieTicketOrder.Properties.Resources.resources
+C:\Users\LCT\Desktop\8888\MovieTicketOrder\obj\Debug\MovieTicketOrder.csproj.GenerateResource.cache
+C:\Users\LCT\Desktop\8888\MovieTicketOrder\obj\Debug\MovieTicketOrder.csproj.CoreCompileInputs.cache
+C:\Users\LCT\Desktop\8888\MovieTicketOrder\obj\Debug\MovieTicketOrder.exe
+C:\Users\LCT\Desktop\8888\MovieTicketOrder\obj\Debug\MovieTicketOrder.pdb
+C:\Users\LCT\Desktop\8888\MovieTicketOrder\obj\Debug\MovieTicketOrder.exe.config

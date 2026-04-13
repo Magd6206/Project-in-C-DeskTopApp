@@ -1,0 +1,11 @@
+C:\Users\LCT\Desktop\8888\Fruit Memory\FruitMemory\bin\Debug\FruitMemory.exe.config
+C:\Users\LCT\Desktop\8888\Fruit Memory\FruitMemory\bin\Debug\FruitMemory.exe
+C:\Users\LCT\Desktop\8888\Fruit Memory\FruitMemory\bin\Debug\FruitMemory.pdb
+C:\Users\LCT\Desktop\8888\Fruit Memory\FruitMemory\obj\Debug\FruitMemory.csproj.AssemblyReference.cache
+C:\Users\LCT\Desktop\8888\Fruit Memory\FruitMemory\obj\Debug\FruitMemory.Form1.resources
+C:\Users\LCT\Desktop\8888\Fruit Memory\FruitMemory\obj\Debug\FruitMemory.Properties.Resources.resources
+C:\Users\LCT\Desktop\8888\Fruit Memory\FruitMemory\obj\Debug\FruitMemory.csproj.GenerateResource.cache
+C:\Users\LCT\Desktop\8888\Fruit Memory\FruitMemory\obj\Debug\FruitMemory.csproj.CoreCompileInputs.cache
+C:\Users\LCT\Desktop\8888\Fruit Memory\FruitMemory\obj\Debug\FruitMemory.exe
+C:\Users\LCT\Desktop\8888\Fruit Memory\FruitMemory\obj\Debug\FruitMemory.pdb
+C:\Users\LCT\Desktop\8888\Fruit Memory\FruitMemory\obj\Debug\FruitMemory.exe.config

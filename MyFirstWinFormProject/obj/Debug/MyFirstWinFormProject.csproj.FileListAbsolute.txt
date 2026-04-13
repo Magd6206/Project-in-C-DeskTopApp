@@ -1,0 +1,13 @@
+C:\Users\LCT\Desktop\8888\MyFirstWinFormProject\bin\Debug\MyFirstWinFormProject.exe.config
+C:\Users\LCT\Desktop\8888\MyFirstWinFormProject\bin\Debug\MyFirstWinFormProject.exe
+C:\Users\LCT\Desktop\8888\MyFirstWinFormProject\bin\Debug\MyFirstWinFormProject.pdb
+C:\Users\LCT\Desktop\8888\MyFirstWinFormProject\obj\Debug\MyFirstWinFormProject.csproj.AssemblyReference.cache
+C:\Users\LCT\Desktop\8888\MyFirstWinFormProject\obj\Debug\MyFirstWinFormProject.Form1.resources
+C:\Users\LCT\Desktop\8888\MyFirstWinFormProject\obj\Debug\MyFirstWinFormProject.Properties.Resources.resources
+C:\Users\LCT\Desktop\8888\MyFirstWinFormProject\obj\Debug\MyFirstWinFormProject.csproj.GenerateResource.cache
+C:\Users\LCT\Desktop\8888\MyFirstWinFormProject\obj\Debug\MyFirstWinFormProject.csproj.CoreCompileInputs.cache
+C:\Users\LCT\Desktop\8888\MyFirstWinFormProject\obj\Debug\MyFirstWinFormProject.exe
+C:\Users\LCT\Desktop\8888\MyFirstWinFormProject\obj\Debug\MyFirstWinFormProject.pdb
+C:\Users\LCT\Desktop\8888\MyFirstWinFormProject\obj\Debug\MyFirstWinFormProject.exe.config
+C:\Users\LCT\Desktop\8888\MyFirstWinFormProject\obj\Debug\MyFirstWinFormProject.Form2.resources
+C:\Users\LCT\Desktop\8888\MyFirstWinFormProject\obj\Debug\MyFirstWinFormProject.FormMessageBoxs.resources
